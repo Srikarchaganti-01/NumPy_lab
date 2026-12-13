@@ -1,7 +1,5 @@
 def show_menu():
-    print("==============================")
-    print("       NUMPY LAB v1.0")
-    print("==============================")
+    print("\n\n\n\n1NUMPY LAB v1.0")
 
     print("1. Array Lab")
     print("2. Matrix Calculator")
@@ -17,6 +15,7 @@ from Modules.stats_lab import stats_lab
 from Modules.filtering_eng import filtering_eng
 from Modules.rand_lab import rand_lab
 from Modules.array_trans import array_trans
+from Modules.array_lab import devTest
 
 while True:
     show_menu()
@@ -32,5 +31,5 @@ while True:
     elif choice == "0":
         print("Exiting NumPy Lab...")
         break
-    else:   print("Invalid choice!")
+    else:   devTest()
         
