@@ -42,6 +42,8 @@ def numrange_arr():
     arr = np.arange(start,stop,step)
     print('The Seq Of nums in specified range are : ',arr)
     return arr
+
+
 def arr_creation():
     print('\nArray Creation SubMenu : ')
     print('1. Create a 1D array')
@@ -82,26 +84,29 @@ def arr_indexing(arr):
     else: print('Unsupported Dimensions')
 
 
-def arr_slicing():
-    pass
+def arr_slicing(arr):
+    print('Dimensions of Curr array : ',arr.ndim)
+    print('Shape of Curr array : ',arr.shape)
+    
+    if arr.ndim == 1:
+        start = int(input('Enter the start Index for Slicing (inc) : '))
+        stop  = int(input('Enter the Stop  Index for slicing (exc) : '))
+        step  = int(input('Enter the Step Value for Slicing : '))
+        res = arr[start:stop:step]
+    elif arr.ndim == 2:
+        rstart = int(input('Enter the start Index of Row for Slicing (inc) : '))
+        rstop  = int(input('Enter the Stop  Index of Row for slicing (exc) : '))
+        rstep  = int(input('Enter the Step Value of Row for Slicing : '))
+        cstart = int(input('Enter the start Index of Col for Slicing (inc) : '))
+        cstop  = int(input('Enter the Stop  Index of Col for slicing (exc) : '))
+        cstep  = int(input('Enter the Step Value of col for Slicing : '))
+        res = arr[rstart:rstop:rstep,cstart:cstop:cstep]
+        
+    print('The Resulting Array after Slicing is : \n',res)
+    return res
 
-
-def arr_properties():
-    pass
-
-
-
-
-
-
-def back_2_alm():
-    pass
-def back_2_mm():
-    pass
-
-
-def array_lab():
-    current_array = None
+def array_lab(arr):
+    current_array = arr
 
     while True:
         print("\n\nWelcome to Array Lab!")
@@ -110,7 +115,7 @@ def array_lab():
         print('1. Create a new Array ')
         print('2. Inspect an existing array')
         print('3. Array Indexing')
-        print('4. Array Properties')
+        print('4. Array slicing')
         print('0. Back TO main Menu')
 
         choice = input("Enter your choice: ")
@@ -121,8 +126,10 @@ def array_lab():
         elif choice == "4": arr_slicing(current_array)
         elif choice == "0": break
         else:   print("Invalid choice!")
+        
+    return current_array
 
             
 
 def devTest():
-    arr_inspection()
+    arr_creation()
