@@ -68,8 +68,18 @@ def arr_inspection(arr):
     print('Memory Occupied by the array (bytes) : ',arr.nbytes)
 
 
-def arr_indexing():
-    pass
+def arr_indexing(arr):
+    print('Dimensions of Curr array : ',arr.ndim)
+    print('Shape of Curr array : ',arr.shape)
+    
+    if arr.ndim == 1:
+        i = int(input('Enter the Index of Element to be Accessed : '))
+        print(f'The Element at arr[{i}] is : ',arr[i])
+    elif arr.ndim == 2:
+        r = int(input('Enter the Row index of the Element '))
+        c = int(input('Enter the Col index of the Element '))
+        print(f'The Element atindex arr[{r}][{c}] is : ',arr[r][c])
+    else: print('Unsupported Dimensions')
 
 
 def arr_slicing():
