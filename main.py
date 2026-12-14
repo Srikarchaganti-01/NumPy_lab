@@ -28,7 +28,7 @@ while True:
     
     if choice == "1":   current_array = array_lab(current_array)
     elif choice == "2": matrix_cal()
-    elif choice == "3": stats_lab()
+    elif choice == "3": stats_lab(current_array)
     elif choice == "4": filtering_eng()
     elif choice == "5": rand_lab()
     elif choice == "6": current_array = array_trans(current_array)
